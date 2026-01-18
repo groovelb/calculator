@@ -18,11 +18,11 @@ body {
   min-height: 100vh;
   background: linear-gradient(
     135deg,
-    #1a1a2e 0%,
-    #16213e 25%,
-    #0f3460 50%,
-    #1a1a2e 75%,
-    #16213e 100%
+    #000000 0%,
+    #1a1a1a 25%,
+    #0d0d0d 50%,
+    #1f1f1f 75%,
+    #000000 100%
   );
   background-size: 400% 400%;
   animation: gradientShift 15s ease infinite;
